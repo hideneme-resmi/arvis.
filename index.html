@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hi-Deneme | LGS Kurumsal Arşiv</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; margin: 0; padding: 0; background-color: #ffffff; color: #333; overflow-x: hidden; text-align: center; }
+        
+        /* Hareketli Header */
+        .header { background: linear-gradient(135deg, #0052cc 0%, #003d99 100%); color: white; padding: 70px 20px; clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%); }
+        
+        /* Başlık Animasyonu */
+        .header h1 { font-size: 45px; margin: 0; animation: slideDown 1.2s ease-out; letter-spacing: 3px; }
+        .header p { font-size: 18px; opacity: 0.8; margin-top: 10px; animation: fadeIn 2.5s ease-in; }
+
+        @keyframes slideDown { from { transform: translateY(-60px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 0.8; } }
+
+        /* Beyaz Konteynır */
+        .container { max-width: 800px; margin: -40px auto 50px; padding: 40px; background: white; border-radius: 20px; box-shadow: 0 15px 50px rgba(0,0,0,0.1); }
+
+        .info-box { border-left: 6px solid #0052cc; background: #f8faff; padding: 25px; margin: 30px 0; text-align: left; font-size: 17px; border-radius: 0 15px 15px 0; }
+
+        /* Telegram Butonu */
+        .tg-button { display: inline-block; background: #229ED9; color: white; text-decoration: none; padding: 18px 45px; border-radius: 50px; font-size: 20px; font-weight: bold; margin-top: 20px; transition: 0.4s; box-shadow: 0 5px 20px rgba(34, 158, 217, 0.4); }
+        .tg-button:hover { background: #1c82b3; transform: scale(1.08); box-shadow: 0 8px 25px rgba(34, 158, 217, 0.6); }
+
+        .archive-btn { display: block; margin-top: 25px; color: #0052cc; text-decoration: none; font-weight: 600; font-size: 18px; transition: 0.3s; }
+        .archive-btn:hover { color: #003d99; }
+
+        .footer { font-size: 13px; color: #bbb; margin-top: 80px; padding-bottom: 30px; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Hİ-DENEME</h1>
+        <p>LGS Hazırlık Sürecinde Yeni Nesil Asistanın.</p>
+    </div>
+
+    <div class="container">
+        <h2 style="color:#0052cc; font-size: 30px;">Kurumsal Deneme Portalı</h2>
+        <p style="font-size: 18px; color: #555;">Hieda arşiv geleneğini modern tasarımla buluşturuyoruz.</p>
+
+        <div class="info-box">
+            🚀 <b>Deneme Paylaşımı Hakkında:</b><br>
+            Elindeki denemeleri veya güncel dokümanları paylaşarak topluluğa destek olabilirsin. Hemen aşağıdan bize ulaş!
+        </div>
+
+        <!-- Telegram Linkin Buraya Eklendi -->
+        <a href="https://t.me" target="_blank" class="tg-button">✈️ Telegram'dan Dosya Gönder</a>
+        
+        <a href="#" class="archive-btn">📂 Arşivi Görüntüle (Yakında)</a>
+    </div>
+
+    <div class="footer">
+        © 2024 Hi-Deneme Arşiv • Eğitimde Kalite ve Güven
+    </div>
+
+</body>
+</html>
